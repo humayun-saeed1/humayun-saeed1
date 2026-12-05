@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="384" viewBox="0 0 1000 384" role="img" aria-label="GitHub activity">
+<style>
+  .label{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:12px;letter-spacing:1.5px;fill:#656C76}
+  .note{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:11.5px;fill:#656C76}
+  .num{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;font-size:28px;font-weight:600;letter-spacing:-.5px;fill:#F0F6FC}
+  .cap{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;font-size:13.5px;fill:#9198A1}
+  .lang{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;font-size:14px;fill:#F0F6FC}
+  .pct{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:12px;fill:#656C76}
+  .in{animation:in .9s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes in{from{opacity:0;transform:translateY(8px)}}
+  .line{fill:none;stroke:#F0F6FC;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;
+         stroke-dasharray:1379;animation:draw 2.6s .4s cubic-bezier(.4,0,.2,1) both}
+  @keyframes draw{from{stroke-dashoffset:1379}}
+  .grow{transform-box:fill-box;transform-origin:left center;animation:grow 1.2s .6s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes grow{from{transform:scaleX(0)}}
+  .ring{fill:none;stroke:#3FB950;transform-box:fill-box;transform-origin:center;animation:ring 2.4s ease-out infinite}
+  @keyframes ring{from{opacity:.8;transform:scale(1)}to{opacity:0;transform:scale(2.6)}}
+</style>
+<text class="label" x="0" y="44">ACTIVITY</text>
+<text class="note" x="0" y="66">live · 05 dec</text>
+<g class="in" style="animation-delay:0.00s"><text class="num" x="190.0" y="52">1,445</text><text class="cap" x="190.0" y="76">contributions since 2024</text></g>
+<g class="in" style="animation-delay:0.08s"><text class="num" x="392.5" y="52">49</text><text class="cap" x="392.5" y="76">pull requests</text></g>
+<g class="in" style="animation-delay:0.16s"><text class="num" x="595.0" y="52">5</text><text class="cap" x="595.0" y="76">day streak · best 13</text></g>
+<g class="in" style="animation-delay:0.24s"><text class="num" x="797.5" y="52">135</text><text class="cap" x="797.5" y="76">active days · 12 months</text></g>
+<line x1="190" x2="994" y1="238.5" y2="238.5" stroke="#3D444D"/>
+<path class="line" d="M190.0 235.7 C192.5 236.0 200.7 237.6 205.8 238.0 C210.8 238.0 216.5 238.0 221.5 238.0 C226.6 237.5 232.2 235.6 237.3 234.9 C242.3 234.1 248.0 232.8 253.1 233.3 C258.1 233.8 263.8 237.3 268.8 238.0 C273.9 238.0 279.5 238.0 284.6 238.0 C289.6 238.0 295.3 238.0 300.4 238.0 C305.4 238.0 311.1 238.0 316.1 238.0 C321.2 238.0 326.8 238.0 331.9 238.0 C336.9 238.0 342.6 238.0 347.6 238.0 C352.7 238.0 358.4 238.0 363.4 238.0 C368.5 238.0 374.1 238.0 379.2 238.0 C384.2 238.0 389.9 238.0 394.9 238.0 C400.0 238.0 405.7 238.0 410.7 238.0 C415.8 238.0 421.4 238.0 426.5 238.0 C431.5 236.6 437.2 229.4 442.2 229.4 C447.3 229.4 453.0 238.0 458.0 238.0 C463.0 237.5 468.7 226.3 473.8 226.3 C478.8 226.3 484.5 236.5 489.5 238.0 C494.6 238.0 500.2 236.7 505.3 235.7 C510.3 234.7 516.0 231.4 521.1 231.8 C526.1 232.1 531.8 237.0 536.8 238.0 C541.9 238.0 547.5 238.0 552.6 238.0 C557.6 238.0 563.3 238.0 568.4 238.0 C573.4 237.8 579.1 236.4 584.1 236.4 C589.2 236.4 594.8 238.0 599.9 238.0 C604.9 236.1 610.6 227.9 615.6 224.8 C620.7 221.6 626.4 218.0 631.4 218.5 C636.5 219.0 642.1 226.9 647.2 227.9 C652.2 228.9 657.9 232.2 662.9 224.8 C668.0 217.3 673.7 185.9 678.7 181.2 C683.8 176.4 689.4 193.3 694.5 195.2 C699.5 197.0 705.2 201.4 710.2 192.8 C715.3 184.2 721.0 135.8 726.0 141.5 C731.0 147.1 736.7 219.0 741.8 227.9 C746.8 236.7 752.5 206.5 757.5 196.7 C762.6 187.0 768.2 165.7 773.3 167.1 C778.3 168.6 784.0 202.6 789.1 206.1 C794.1 209.6 799.8 188.7 804.8 188.9 C809.9 189.2 815.5 201.8 820.6 207.6 C825.6 213.5 831.3 231.9 836.4 225.5 C841.4 219.2 847.1 182.3 852.1 167.9 C857.2 153.6 862.8 134.4 867.9 136.0 C872.9 137.6 878.6 168.7 883.6 178.0 C888.7 187.4 894.4 189.0 899.4 194.4 C904.5 199.8 910.1 216.9 915.2 211.5 C920.2 206.2 925.9 162.4 930.9 160.9 C936.0 159.4 941.7 198.4 946.7 202.2 C951.8 205.9 957.4 184.3 962.5 184.3 C967.5 184.3 973.2 197.9 978.2 202.2 C983.3 206.4 991.5 209.4 994.0 210.7"/>
+<text class="note" x="237.3" y="260" text-anchor="middle">jan</text>
+<text class="note" x="316.1" y="260" text-anchor="middle">feb</text>
+<text class="note" x="379.2" y="260" text-anchor="middle">mar</text>
+<text class="note" x="442.2" y="260" text-anchor="middle">apr</text>
+<text class="note" x="505.3" y="260" text-anchor="middle">may</text>
+<text class="note" x="584.1" y="260" text-anchor="middle">jun</text>
+<text class="note" x="647.2" y="260" text-anchor="middle">jul</text>
+<text class="note" x="710.2" y="260" text-anchor="middle">aug</text>
+<text class="note" x="789.1" y="260" text-anchor="middle">sep</text>
+<text class="note" x="852.1" y="260" text-anchor="middle">oct</text>
+<text class="note" x="930.9" y="260" text-anchor="middle">nov</text>
+<circle class="ring" cx="994.0" cy="210.7" r="3.5"/><circle cx="994.0" cy="210.7" r="3.5" fill="#3FB950"/>
+<text class="note in" style="animation-delay:2.4s" x="867.9" y="126.0" text-anchor="middle">131/wk</text>
+<text class="note" x="0" y="260">12 months</text>
+<line x1="0" x2="1000" y1="277.5" y2="277.5" stroke="#3D444D"/>
+<text class="label" x="0" y="318">LANGUAGES</text>
+<clipPath id="lb"><rect x="190" y="308" width="810" height="6" rx="3"/></clipPath><g clip-path="url(#lb)">
+<rect class="grow" x="190.0" y="308" width="409.4" height="6" fill="#F0F6FC" fill-opacity="1"/>
+<rect class="grow" x="598.9" y="308" width="280.6" height="6" fill="#F0F6FC" fill-opacity="0.62"/>
+<rect class="grow" x="879.1" y="308" width="121.4" height="6" fill="#F0F6FC" fill-opacity="0.38"/>
+</g>
+<g class="in" style="animation-delay:0.80s"><circle cx="194" cy="341" r="4" fill="#F0F6FC" fill-opacity="1"/><text class="lang" x="204" y="346">JavaScript</text><text class="pct" x="291" y="346">50%</text></g>
+<g class="in" style="animation-delay:0.88s"><circle cx="345.2" cy="341" r="4" fill="#F0F6FC" fill-opacity="0.62"/><text class="lang" x="355.2" y="346">TypeScript</text><text class="pct" x="442" y="346">35%</text></g>
+<g class="in" style="animation-delay:0.96s"><circle cx="496.4" cy="341" r="4" fill="#F0F6FC" fill-opacity="0.38"/><text class="lang" x="506.4" y="346">Python</text><text class="pct" x="562" y="346">15%</text></g>
+<line x1="0" x2="1000" y1="383.5" y2="383.5" stroke="#3D444D"/>
+</svg>
